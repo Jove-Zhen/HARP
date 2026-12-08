@@ -1,6 +1,8 @@
 # HARP: Training-Free Dual-Profile Agentic Communication for LLM-Based Recommendation
 
-Code implementation of HARP: Training-Free Dual-Profile Agentic Communication for LLM-Based Recommendation (NeurIPS 2026) 
+Code implementation of Training-Free Dual-Profile Agentic Communication for LLM-Based Recommendation (NeurIPS 2026) 
+
+Title: HARP: Training-Free Dual-Profile Agentic Communication for LLM-Based Recommendation
 
 Paper: [arXiv:2611.05319](https://arxiv.org/abs/2611.05319)
 
