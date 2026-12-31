@@ -51,15 +51,12 @@ To convert a single dataset, call `scripts/convert_instructrec.py` with `--input
 
 ```
 data/processed/
-├── instructrec-yelp/        .inter  .meta  .text  .instruction
-├── instructrec-books/
-├── instructrec-goodreads/
-└── instructrec-movietv/
+└── instructrec-yelp/        .inter  .meta  .text  .instruction
 ```
 
 `.inter` holds the interactions, `.meta` the item metadata, `.text` the review text and `.instruction` the per-user request text. The converter also writes `statistics.txt` with the dataset sizes.
 
-**3. Item profiles.** Item profiles are rule-extracted for Yelp. For the other three datasets the item side has no channel profile and the retrieval gate is neutral.
+**3. Item profiles.** This release provides a Yelp-specific example of rule-based item profile extraction.
 
 ## Run
 
