@@ -63,6 +63,8 @@ data/processed/
 
 ## Run
 
+This README provides run examples for Yelp.
+
 ```bash
 pip install -r requirements.txt
 ```
